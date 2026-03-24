@@ -1,0 +1,13 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# Data folders
+models_data/
+
+# Model files (extra safety)
+*.pkl
